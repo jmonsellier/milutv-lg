@@ -1,0 +1,16 @@
+Copyright (c) 2026 Monselio. All rights reserved.
+
+MiluTV is closed-source software. Its use is governed by the terms published at
+https://www.milutv.app/terms/
+
+Permission to redistribute
+
+Anyone may redistribute, free of charge, the official .ipk packages published in
+the releases of this repository, including in a Homebrew Channel repository.
+
+The packages must be redistributed unmodified.
+
+This permission does not cover modified versions of the app, nor the use of the
+MiluTV name or logo for another app.
+
+The open-source libraries included in MiluTV remain under their own licenses.

@@ -1,0 +1,23 @@
+{
+  "paging": { "page": 1, "count": 1, "maxPage": 1, "itemsTotal": 1 },
+  "packages": [
+    {
+      "id": "app.milutv",
+      "title": "MiluTV",
+      "iconUri": "https://raw.githubusercontent.com/jmonsellier/milutv-lg/main/icon.png",
+      "shortDescription": "A player for your own IPTV lists (Xtream Codes, or an M3U URL). It provides no channels, playlists or content. Free, without ads; Premium is optional. Closed source.",
+      "manifest": {
+        "id": "app.milutv",
+        "version": "1.6.0",
+        "type": "web",
+        "title": "MiluTV",
+        "appDescription": "A player for your own IPTV lists. It provides no channels, playlists or content.",
+        "iconUri": "https://raw.githubusercontent.com/jmonsellier/milutv-lg/main/icon.png",
+        "sourceUrl": "https://github.com/jmonsellier/milutv-lg",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/jmonsellier/milutv-lg/releases/download/v1.6.0/app.milutv_1.6.0_sideload.ipk",
+        "ipkHash": { "sha256": "dc188362eae53bc6fe85275cc10cd8118be4aa31a3aaaf619ea2b175e6f96843" }
+      }
+    }
+  ]
+}
