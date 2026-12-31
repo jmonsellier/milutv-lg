@@ -59,7 +59,9 @@ If [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) is al
 https://raw.githubusercontent.com/jmonsellier/milutv-lg/main/repo.json
 ```
 
-MiluTV should then appear in the list, and its updates too. This second way has not been tried on a TV yet: if it does not work for you, use webOS Dev Manager and [open an issue](https://github.com/jmonsellier/milutv-lg/issues).
+Go back to the list and press the refresh button, to the left of the gear icon: MiluTV then appears, and its updates too. Open it and press **Install**.
+
+Tried on a 2018 LG OLED C8 without root, up to MiluTV's page in Homebrew Channel. The install itself from there has not been tried yet: if it fails, use webOS Dev Manager and [open an issue](https://github.com/jmonsellier/milutv-lg/issues).
 
 ## Developer Mode renews itself
 
